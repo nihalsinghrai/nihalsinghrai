@@ -54,6 +54,8 @@ I build automation, workflows and APIs, with a focus on agentic AI. If a process
 
 ## // contact
 
+Portfolio: https://nihalsinghrai.github.io
+
 <p>
   <a href="mailto:contact.nihalsinghrai@gmail.com"><img src="https://img.shields.io/badge/email-contact.nihalsinghrai%40gmail.com-07090d?style=for-the-badge&logo=gmail&logoColor=86a8ff&labelColor=86a8ff" alt="Email" /></a>
   <a href="https://www.linkedin.com/in/nihalsinghrai"><img src="https://img.shields.io/badge/linkedin-nihalsinghrai-07090d?style=for-the-badge&logo=linkedin&logoColor=86a8ff&labelColor=86a8ff" alt="LinkedIn" /></a>
